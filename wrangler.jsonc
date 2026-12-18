@@ -1,0 +1,12 @@
+{
+  // Selah Ridge Worker. Not deployed yet; domain routes stay off until DNS moves to Cloudflare.
+  "name": "selah-ridge",
+  "compatibility_date": "2026-12-01",
+  "main": "worker/index.js",
+  "assets": { "directory": "./site", "binding": "ASSETS", "run_worker_first": true, "html_handling": "drop-trailing-slash", "not_found_handling": "404-page" },
+  // Contact form email: needs Email Routing on the zone with selahridgellc@gmail.com verified as a destination.
+  // "send_email": [{ "name": "MAILER", "destination_address": "selahridgellc@gmail.com" }],
+  // "vars": { "FROM": "website@selahridgecarehome.com", "TO": "selahridgellc@gmail.com" },
+  "observability": { "enabled": true },
+  "workers_dev": true
+}
